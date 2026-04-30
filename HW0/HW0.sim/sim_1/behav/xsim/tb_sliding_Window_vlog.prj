@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../HW0.srcs/sources_1/new/sliding_Window.sv" \
+"../../../../HW0.srcs/sim_1/new/tb_sliding_Window.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

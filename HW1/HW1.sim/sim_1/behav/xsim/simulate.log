@@ -1,0 +1,30 @@
+Time resolution is 1 ps
+
+=== 1.5 + 2.25 ===
+in1 (WI1=4,WF1=4)  bin=00011000  val=1.500000
+in2 (WI2=5,WF2=3)  bin=00010010  val=2.250000
+out (WIO=5,WFO=4) bin=000000000  val=0.000000
+
+=== -3.75 + 1.0 ===
+in1 (WI1=4,WF1=4)  bin=11000100  val=-3.750000
+in2 (WI2=5,WF2=3)  bin=00001000  val=1.000000
+out (WIO=5,WFO=4) bin=000011100  val=1.750000
+
+=== 0.9375 + 0.8125 ===
+in1 (WI1=4,WF1=4)  bin=00001111  val=0.937500
+in2 (WI2=5,WF2=3)  bin=00000111  val=0.875000
+out (WIO=5,WFO=4) bin=111100100  val=-1.750000
+
+=== 7.5 + 9.25 ===
+in1 (WI1=4,WF1=4)  bin=01111000  val=7.500000
+in2 (WI2=5,WF2=3)  bin=01001010  val=9.250000
+out (WIO=5,WFO=4) bin=000001101  val=0.812500
+
+=== -10.0 + -7.0 ===
+in1 (WI1=4,WF1=4)  bin=01100000  val=6.000000
+in2 (WI2=5,WF2=3)  bin=11001000  val=-7.000000
+out (WIO=5,WFO=4) bin=010001100  val=8.750000
+
+All tests done.
+
+$finish called at time : 85 ns : File "C:/Users/edibe/Documents/Documents/Edis Docs/School/SDSU/CompE570 FALL 2025/HW1/HW1.srcs/sim_1/new/tb_ADDER.v" Line 124

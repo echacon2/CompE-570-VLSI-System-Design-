@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../funcApprox.srcs/sources_1/new/coeff_ROM.v" \
+"../../../../funcApprox.srcs/sources_1/new/funcApprox_top.v" \
+"../../../../../../HW1/HW1.srcs/sources_1/new/fxpt_ADDER.v" \
+"../../../../../../HW1/HW1.srcs/sources_1/new/fxpt_MULT.v" \
+"../../../../funcApprox.srcs/sources_1/new/segment_decoder.v" \
+"../../../../funcApprox.srcs/sim_1/new/tb_funcApprox.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

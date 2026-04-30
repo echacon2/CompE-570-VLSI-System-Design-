@@ -1,0 +1,20 @@
+Vivado Simulator v2024.1.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_FIR_behav xil_defaultlib.tb_FIR xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3705] select index 23 into 'INIT' is out of bounds [C:/Users/edibe/Documents/Documents/Edis Docs/School/SDSU/CompE570 FALL 2025/HW6/HW6.srcs/sources_1/new/SRL16E.v:28]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.FIR_top(DATA_WIDTH=24,COEFF_WIDT...
+Compiling module xil_defaultlib.SRL16E(WIDTH=24)
+WARNING: [VRFC 10-3456] index 23 is out of range [15:0] for 'INIT' [C:/Users/edibe/Documents/Documents/Edis Docs/School/SDSU/CompE570 FALL 2025/HW6/HW6.srcs/sources_1/new/SRL16E.v:28]
+Compiling module xil_defaultlib.srl16_chain_default
+Compiling module xil_defaultlib.FIR_top(DATA_WIDTH=24,COEFF_WIDT...
+Compiling module xil_defaultlib.tb_FIR
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_FIR_behav

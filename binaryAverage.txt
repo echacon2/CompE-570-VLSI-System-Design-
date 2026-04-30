@@ -1,0 +1,6 @@
+input: 00000010   | output: 00000000  
+input: 00000011   | output: 00000001  
+input: 00000100   | output: 00000010  
+input: 00000101   | output: 00000011  
+input: 00000110   | output: 00000100  
+input: 00001000   | output: 00000101  

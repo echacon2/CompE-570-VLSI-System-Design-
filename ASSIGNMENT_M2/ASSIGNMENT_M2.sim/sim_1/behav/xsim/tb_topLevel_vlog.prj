@@ -1,0 +1,14 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ASSIGNMENT_M2.srcs/sources_1/new/delayLine.v" \
+"../../../../ASSIGNMENT_M2.srcs/sources_1/new/para_adder.v" \
+"../../../../ASSIGNMENT_M2.srcs/sources_1/new/para_multi.v" \
+"../../../../ASSIGNMENT_M2.srcs/sources_1/new/quadratic.v" \
+"../../../../ASSIGNMENT_M2.srcs/sources_1/new/topLevel.v" \
+"../../../../ASSIGNMENT_M2.srcs/sim_1/new/tb_topLevel.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,4 @@
+angle_q  cosine_q  sine_q   (Q1.8, hex)
+000      3db       0f7
+0c9      3db       0f7
+37a      3d3       309

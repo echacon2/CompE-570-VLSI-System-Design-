@@ -1,0 +1,7 @@
+Running: xsim.dir/SOS__behav/xsimk.exe -simmode gui -wdb SOS__behav.wdb -simrunnum 0 -socket 62871
+Design successfully loaded
+Design Loading Memory Usage: 9872 KB (Peak: 9872 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 10412 KB (Peak: 10412 KB)
+Simulation CPU Usage: 62 ms

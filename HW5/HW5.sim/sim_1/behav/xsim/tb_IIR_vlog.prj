@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../HW5.srcs/sources_1/new/IIR.v" \
+"../../../../HW5.srcs/sources_1/new/SOS_.v" \
+"../../../../HW5.srcs/sources_1/new/biquad.v" \
+"../../../../HW5.srcs/sources_1/new/scaler.v" \
+"../../../../HW5.srcs/sim_1/new/tb_IIR.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+Simulation finished, results written to movingAverageOutput.txt
+$finish called at time : 95 ns : File "C:/Users/edibe/Documents/Documents/Edis Docs/School/SDSU/CompE570 FALL 2025/HW0/HW0.srcs/sim_1/new/tb_sliding_Window.sv" Line 56
